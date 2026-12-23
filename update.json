@@ -1,0 +1,14 @@
+{
+  "versionCode": 78,
+  "versionName": "2.67",
+  "mandatory": false,
+  "storeUrl": "",
+  "notes_ar": [
+    "تنبيه داخل التطبيق عند نزول تحديث جديد",
+    "واجهة وش الجديد بعد كل تحديث"
+  ],
+  "notes_en": [
+    "In-app notification when a new update is available",
+    "What's new screen after each update"
+  ]
+}
